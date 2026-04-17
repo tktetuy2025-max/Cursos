@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #d9f0ff; 
+    text-align: center;
+}
+
+
+p{
+    max-width: 500px;
+    margin: 10px auto;
+}
+
+
+img{
+    width: 200px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+
+table{
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #ffffff; 
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+th{
+    background-color: #87ceeb; 
+    color: black;
+    padding: 10px;
+}
+
+
+td{
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+
+footer{
+    margin-top: 15px;
+}
